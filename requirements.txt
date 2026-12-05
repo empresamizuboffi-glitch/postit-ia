@@ -1,0 +1,6 @@
+# Python 3.11+ no Windows (inclui tkinter)
+pywebview==6.2.1
+pystray==0.19.5
+qrcode==8.2
+pillow
+psutil

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Python embutido, bibliotecas baixadas e binarios (so entram nos instaladores)
+runtime/
+vendor/
+build/
+dist/
+out/
+payload/
+*.exe
+*.zip
+*.msi
+*.pfx
+*.p12
+*.cer
+*.snk
+# Dados e chaves de quem usa (nunca versionar)
+.env
+.env.*
+*.env
+.secrets/
+config.json
+*_state.json
+*_history.json
+*.log
+notas.txt
