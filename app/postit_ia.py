@@ -11,6 +11,11 @@ import webbrowser
 DIR = os.path.dirname(os.path.abspath(__file__))
 if DIR not in sys.path:
     sys.path.insert(0, DIR)
+try:
+    import make_icons
+    make_icons.ensure()
+except Exception:
+    pass
 NOTES = os.path.join(DIR, "notas.txt")
 
 BG = "#0a0a0c"; CARD = "#141417"; GOLD = "#E5E7EB"; FG = "#f1f5f9"; MUTED = "#8a8f9c"; ACC = "#facc15"

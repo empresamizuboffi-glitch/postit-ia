@@ -70,7 +70,7 @@ installer/    scripts do instalador sem administrador
 requirements.txt
 ```
 
-Os instaladores `.exe` e o Python embutido não ficam no repositório. Eles são gerados e publicados nas Releases.
+Os ícones (`postit_icon.png` e `postit_ia.ico`) são gerados na primeira execução por `app/make_icons.py`. Os instaladores `.exe` e o Python embutido não ficam no repositório. Eles são gerados e publicados nas Releases.
 
 ## Licença
 

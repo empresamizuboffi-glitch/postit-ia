@@ -27,3 +27,6 @@ config.json
 *_history.json
 *.log
 notas.txt
+# Icones gerados por app/make_icons.py na primeira execucao
+app/postit_ia.ico
+app/assets/postit_icon.png
